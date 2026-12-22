@@ -61,10 +61,17 @@ jobs:
       - run: flutter pub get
       - name: Render screenshots (golden files)
         run: SCREENSHOTS=1 flutter test --update-goldens test/screenshots
+      - name: Combine screenshots into one PDF
+        run: |
+          pip install --quiet img2pdf
+          img2pdf docs/screenshots/showcase.png docs/screenshots/products.png docs/screenshots/profile.png \
+            --pagesize A4 --fit into -o docs/screenshots/screenshots.pdf
       - uses: actions/upload-artifact@v4
         with:
           name: screenshots
-          path: docs/screenshots/*.png
+          path: |
+            docs/screenshots/*.png
+            docs/screenshots/screenshots.pdf
           if-no-files-found: error
 
   build-apk:
