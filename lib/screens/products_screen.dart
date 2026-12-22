@@ -27,12 +27,20 @@ class _ProductsScreenState extends State<ProductsScreen> {
   @override
   void initState() {
     super.initState();
-    _future = widget.api.fetchProducts();
+    _future = _load();
+  }
+
+  /// Запускає завантаження; помилка відображається через [FutureBuilder],
+  /// тому `ignore()` лише позначає її як оброблену для zone (без "unhandled").
+  Future<List<Product>> _load() {
+    final future = widget.api.fetchProducts();
+    future.ignore();
+    return future;
   }
 
   void _reload() {
     setState(() {
-      _future = widget.api.fetchProducts();
+      _future = _load();
     });
   }
 
