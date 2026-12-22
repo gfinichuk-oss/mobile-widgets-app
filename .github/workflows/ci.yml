@@ -51,6 +51,9 @@ jobs:
     name: Generate README screenshots
     runs-on: ubuntu-latest
     needs: test
+    # Потрібен запис, щоб закомітити знімки назад у репозиторій.
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v4
       - uses: subosito/flutter-action@v2
@@ -66,6 +69,17 @@ jobs:
           pip install --quiet img2pdf
           img2pdf docs/screenshots/showcase.png docs/screenshots/products.png docs/screenshots/profile.png \
             --pagesize A4 --fit into -o docs/screenshots/screenshots.pdf
+      - name: Commit screenshots to the repository
+        if: github.ref == 'refs/heads/main'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f docs/screenshots/showcase.png docs/screenshots/products.png docs/screenshots/profile.png docs/screenshots/screenshots.pdf
+          if git diff --cached --quiet; then echo "no changes"; else
+            git commit -m "docs: update screenshots [skip ci]"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
       - uses: actions/upload-artifact@v4
         with:
           name: screenshots

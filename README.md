@@ -1,4 +1,4 @@
-# flutter-widgets-finichuk
+# mobile-widgets-app
 
 Практична робота 5 з дисципліни «Програмування для мобільних платформ» - **розробка custom віджетів у Flutter**.
 
@@ -6,8 +6,8 @@
 
 | Артефакт | Посилання |
 |---|---|
-| GitHub repository | _(це репозиторій)_ |
-| Live demo (Flutter Web) | `https://<ваш-github-логін>.github.io/flutter-widgets-finichuk/` |
+| GitHub repository | https://github.com/gfinichuk-oss/mobile-widgets-app |
+| Live demo (Flutter Web) | https://gfinichuk-oss.github.io/mobile-widgets-app/ |
 | Відео-демонстрація | _вставити YouTube/Vimeo посилання_ |
 | Design system (Figma) | https://www.figma.com/design/eeBocKmyLqYkLtZxCfR5fS (перед подачею: Share → Anyone with the link can view) |
 | Діаграми (draw.io / Miro) | [`docs/diagrams/architecture.drawio`](docs/diagrams/architecture.drawio) · [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) |
