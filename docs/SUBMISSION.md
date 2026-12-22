@@ -17,7 +17,7 @@ flutter run -d chrome                   # пройти всі вкладки в�
 
 ## DEL-1. GitHub Repository
 
-1. На github.com створити **публічний** репозиторій `flutter-widgets-finichuk` (без README/.gitignore - вони вже є в проєкті).
+1. На github.com створити **публічний** репозиторій `mobile-widgets-app` (без README/.gitignore - вони вже є в проєкті).
 2. Налаштувати автора комітів (ім'я та email з вашого GitHub) і переписати його в історії:
    ```bash
    git config user.name "Ваше Ім'я"
@@ -26,7 +26,7 @@ flutter run -d chrome                   # пройти всі вкладки в�
    ```
 3. Підключити репозиторій і відправити код:
    ```bash
-   git remote add origin https://github.com/<логін>/flutter-widgets-finichuk.git
+   git remote add origin https://github.com/gfinichuk-oss/mobile-widgets-app.git
    git push -u origin main
    ```
 4. Перевірити: `git log --oneline` показує ≥ 10 комітів; README відображається.
@@ -37,7 +37,7 @@ flutter run -d chrome                   # пройти всі вкладки в�
 
 1. *Settings → Pages → Source → GitHub Actions*.
 2. Після push перейти у вкладку *Actions* і дочекатися зеленого запуску `CI and deploy`.
-3. Адреса: `https://<логін>.github.io/flutter-widgets-finichuk/`.
+3. Адреса: `https://gfinichuk-oss.github.io/mobile-widgets-app/`.
 4. Відкрити на телефоні та ПК - перевірити responsive (на ширині ≥ 900 px з'являється бічна навігація).
 
 **Evidence:** Live demo URL. Додатково: APK з *Actions → Artifacts → app-release-apk* → Google Drive; HTML-звіт покриття - artifact `coverage-report`.
@@ -67,7 +67,7 @@ flutter run -d chrome                   # пройти всі вкладки в�
 
 ## DEL-5. Architecture Documentation
 
-* [`ARCHITECTURE.md`](ARCHITECTURE.md) - Mermaid-діаграми (шари, widget tree, state flows, lifecycle) - GitHub показує їх одразу. Посилання вигляду `https://github.com/<логін>/flutter-widgets-finichuk/blob/main/docs/ARCHITECTURE.md`.
+* [`ARCHITECTURE.md`](ARCHITECTURE.md) - Mermaid-діаграми (шари, widget tree, state flows, lifecycle) - GitHub показує їх одразу. Посилання вигляду `https://github.com/gfinichuk-oss/mobile-widgets-app/blob/main/docs/ARCHITECTURE.md`.
 * [`diagrams/architecture.drawio`](diagrams/architecture.drawio) - draw.io з 3 сторінками (відкрити на app.diagrams.net → *File → Open from → Device*; за потреби *File → Share* / експорт PNG).
 * [`API_CONTRACT.md`](API_CONTRACT.md) - API contract.
 

@@ -70,8 +70,8 @@ docs/                          # архітектура, діаграми, desig
 У репозиторії зберігаються лише `lib/`, `test/`, `docs/` і конфігурація. Платформні папки (`android/`, `ios/`, `web/`) створює Flutter:
 
 ```bash
-git clone https://github.com/<ваш-github-логін>/flutter-widgets-finichuk.git
-cd flutter-widgets-finichuk
+git clone https://github.com/gfinichuk-oss/mobile-widgets-app.git
+cd mobile-widgets-app
 
 # одноразово: згенерувати платформні папки (наявні файли не перезаписуються)
 flutter create . --platforms=web,android,ios --project-name mobile_widgets_app
@@ -92,7 +92,7 @@ genhtml coverage/lcov.info -o coverage/html
 ### Збірка
 
 ```bash
-flutter build web --release --base-href "/flutter-widgets-finichuk/"
+flutter build web --release --base-href "/mobile-widgets-app/"
 flutter build apk --release      # build/app/outputs/flutter-apk/app-release.apk
 ```
 

@@ -11,7 +11,7 @@ Workflow [`.github/workflows/ci.yml`](../.github/workflows/ci.yml) при кож
 
 **Одноразове налаштування:** *Settings → Pages → Build and deployment → Source: **GitHub Actions***.
 
-Після першого успішного запуску адреса: `https://<логін>.github.io/flutter-widgets-finichuk/` - це і є **Live demo URL**.
+Після першого успішного запуску адреса: `https://gfinichuk-oss.github.io/mobile-widgets-app/` - це і є **Live demo URL**.
 
 ## Flutter Web → Firebase Hosting (альтернатива)
 
