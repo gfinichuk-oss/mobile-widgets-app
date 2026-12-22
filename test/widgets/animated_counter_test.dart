@@ -134,7 +134,7 @@ void main() {
       expect(_valueText(tester), '0');
     });
 
-    testWidgets('didUpdateWidget applies new initialValue and clamps to max',
+    testWidgets('didUpdateWidget applies new initialValue',
         (tester) async {
       await tester.pumpWidget(_wrap(const AnimatedCounter(initialValue: 2)));
       await tester.pumpAndSettle();
@@ -144,10 +144,23 @@ void main() {
       );
       await tester.pumpAndSettle();
       expect(_valueText(tester), '7');
+    });
 
-      // maxValue став меншим за поточне значення -> значення обрізається.
+    testWidgets('didUpdateWidget clamps value when maxValue shrinks',
+        (tester) async {
       await tester.pumpWidget(
-        _wrap(const AnimatedCounter(initialValue: 7, maxValue: 5)),
+        _wrap(const AnimatedCounter(initialValue: 2, maxValue: 10)),
+      );
+      await tester.pumpAndSettle();
+      for (var i = 0; i < 5; i++) {
+        await tester.tap(find.byKey(_inc));
+        await tester.pumpAndSettle();
+      }
+      expect(_valueText(tester), '7');
+
+      // initialValue не змінився, а maxValue став меншим за поточне значення.
+      await tester.pumpWidget(
+        _wrap(const AnimatedCounter(initialValue: 2, maxValue: 5)),
       );
       await tester.pumpAndSettle();
       expect(_valueText(tester), '5');
