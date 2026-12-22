@@ -34,7 +34,7 @@ jobs:
 
       - run: flutter pub get
       - run: flutter analyze --no-fatal-infos
-      - run: flutter test --coverage
+      - run: flutter test --coverage --exclude-tags screenshots
 
       - name: Coverage report (HTML)
         run: |
@@ -46,6 +46,26 @@ jobs:
         with:
           name: coverage-report
           path: coverage/html
+
+  screenshots:
+    name: Generate README screenshots
+    runs-on: ubuntu-latest
+    needs: test
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+      - run: flutter create . --platforms=web --project-name mobile_widgets_app --org ua.edu.student
+      - run: flutter pub get
+      - name: Render screenshots (golden files)
+        run: flutter test --tags screenshots --update-goldens test/screenshots
+      - uses: actions/upload-artifact@v4
+        with:
+          name: screenshots
+          path: docs/screenshots/*.png
+          if-no-files-found: error
 
   build-apk:
     name: Build Android APK

@@ -9,3 +9,10 @@
 | `profile.png` | вкладка «Профіль» з кількома обраними товарами |
 
 Як зробити: `flutter run -d chrome`, DevTools браузера → режим пристрою (Ctrl+Shift+M) → 390×844 → «Capture screenshot». Або кнопка скріншота в Android Studio / Xcode Simulator (Cmd+S).
+
+
+## Автоматично (рекомендовано)
+
+Після пушу в GitHub відкрийте Actions → останній запуск → артефакт **screenshots**. Розпакуйте три PNG у цю папку, закомітьте й запуште.
+Локально те саме: `flutter test --tags screenshots --update-goldens test/screenshots`.
+Знімки малюються тестовим рушієм із шрифтами Roboto та MaterialIcons із Flutter SDK, тож можуть трохи відрізнятися від браузера.
