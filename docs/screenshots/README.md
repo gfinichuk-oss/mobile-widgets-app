@@ -14,5 +14,5 @@
 ## Автоматично (рекомендовано)
 
 Після пушу в GitHub відкрийте Actions → останній запуск → артефакт **screenshots**. Розпакуйте три PNG у цю папку, закомітьте й запуште.
-Локально те саме: `flutter test --tags screenshots --update-goldens test/screenshots`.
+Локально те саме: `SCREENSHOTS=1 flutter test --update-goldens test/screenshots` (у PowerShell: `$env:SCREENSHOTS=1; flutter test --update-goldens test/screenshots`).
 Знімки малюються тестовим рушієм із шрифтами Roboto та MaterialIcons із Flutter SDK, тож можуть трохи відрізнятися від браузера.

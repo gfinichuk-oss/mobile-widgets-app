@@ -34,7 +34,7 @@ jobs:
 
       - run: flutter pub get
       - run: flutter analyze --no-fatal-infos
-      - run: flutter test --coverage --exclude-tags screenshots
+      - run: flutter test --coverage
 
       - name: Coverage report (HTML)
         run: |
@@ -60,7 +60,7 @@ jobs:
       - run: flutter create . --platforms=web --project-name mobile_widgets_app --org ua.edu.student
       - run: flutter pub get
       - name: Render screenshots (golden files)
-        run: flutter test --tags screenshots --update-goldens test/screenshots
+        run: SCREENSHOTS=1 flutter test --update-goldens test/screenshots
       - uses: actions/upload-artifact@v4
         with:
           name: screenshots

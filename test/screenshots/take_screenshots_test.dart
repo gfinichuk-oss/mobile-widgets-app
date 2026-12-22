@@ -1,6 +1,3 @@
-@Tags(<String>['screenshots'])
-library;
-
 import 'dart:io';
 
 import 'package:flutter/material.dart';
@@ -13,8 +10,8 @@ import 'package:mobile_widgets_app/utils/app_state.dart';
 
 /// Генерує docs/screenshots/*.png зі справжнім рендерингом застосунку.
 ///
-/// Запуск: flutter test --tags screenshots --update-goldens test/screenshots
-/// Звичайний `flutter test` ці тести пропускає (див. CI: --exclude-tags screenshots).
+/// Запуск: SCREENSHOTS=1 flutter test --update-goldens test/screenshots
+/// Звичайний `flutter test` ці тести пропускає.
 Future<void> _loadFont(String family, List<String> files) async {
   final root = Platform.environment['FLUTTER_ROOT'];
   if (root == null) return;
@@ -28,6 +25,9 @@ Future<void> _loadFont(String family, List<String> files) async {
   }
   await loader.load();
 }
+
+/// Без SCREENSHOTS=1 тести пропускаються, щоб звичайний `flutter test` не чіпав docs/.
+final bool _enabled = Platform.environment['SCREENSHOTS'] == '1';
 
 void main() {
   setUpAll(() async {
@@ -67,9 +67,9 @@ void main() {
     );
   }
 
-  testWidgets('showcase', (tester) => shoot(tester, 'showcase'));
+  testWidgets('showcase', (tester) => shoot(tester, 'showcase'), skip: !_enabled);
 
-  testWidgets('products', (tester) => shoot(tester, 'products', tabKey: 'nav_products'));
+  testWidgets('products', (tester) => shoot(tester, 'products', tabKey: 'nav_products'), skip: !_enabled);
 
   testWidgets('profile', (tester) async {
     await shoot(
@@ -85,5 +85,5 @@ void main() {
         await tester.tap(find.byKey(const ValueKey<String>('nav_profile')));
       },
     );
-  });
+  }, skip: !_enabled);
 }
