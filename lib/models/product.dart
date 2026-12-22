@@ -30,7 +30,7 @@ class Product {
   /// Рейтинг 0..5.
   final double rating;
 
-  String get formattedPrice => '${price.toStringAsFixed(2)} ₴';
+  String get formattedPrice => '${price.toStringAsFixed(2)} грн';
 
   Product copyWith({
     String? id,

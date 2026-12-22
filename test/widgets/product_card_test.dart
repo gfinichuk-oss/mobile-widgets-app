@@ -38,7 +38,7 @@ void main() {
 
       expect(find.text('Навушники'), findsOneWidget);
       expect(find.text('Бездротові, з шумозаглушенням'), findsOneWidget);
-      expect(find.text('2499.00 ₴'), findsOneWidget);
+      expect(find.text('2499.00 грн'), findsOneWidget);
       expect(find.text('4.5'), findsOneWidget);
       expect(find.text('До кошика'), findsOneWidget);
     });
