@@ -31,7 +31,9 @@ class _ProductsScreenState extends State<ProductsScreen> {
   }
 
   void _reload() {
-    setState(() => _future = widget.api.fetchProducts());
+    setState(() {
+      _future = widget.api.fetchProducts();
+    });
   }
 
   /// Кількість колонок залежно від ширини (responsive).
