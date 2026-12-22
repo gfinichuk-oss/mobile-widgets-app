@@ -9,7 +9,7 @@
 | GitHub repository | _(це репозиторій)_ |
 | Live demo (Flutter Web) | `https://<ваш-github-логін>.github.io/flutter-widgets-finichuk/` |
 | Відео-демонстрація | _вставити YouTube/Vimeo посилання_ |
-| Design system (Figma) | _вставити публічне посилання_ |
+| Design system (Figma) | https://www.figma.com/design/eeBocKmyLqYkLtZxCfR5fS (перед подачею: Share → Anyone with the link can view) |
 | Діаграми (draw.io / Miro) | [`docs/diagrams/architecture.drawio`](docs/diagrams/architecture.drawio) · [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) |
 | Android APK | _вставити посилання на Google Drive_ |
 

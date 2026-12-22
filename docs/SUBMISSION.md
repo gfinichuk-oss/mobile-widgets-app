@@ -45,7 +45,8 @@ flutter run -d chrome                   # пройти всі вкладки в�
 ## DEL-3. Design System Documentation
 
 * Текст і таблиці: [`DESIGN_SYSTEM.md`](DESIGN_SYSTEM.md), токени: [`design/tokens.json`](design/tokens.json).
-* Figma: створити файл → імпортувати токени (плагін *Tokens Studio for Figma* → *Load from JSON*) → побудувати сторінки *Colors*, *Typography*, *Components* (CustomButton × 4 стилі × 3 стани, ProfileWidget compact/expanded, AnimatedCounter, ProductCard) → *Share → Anyone with the link can view*.
+* Figma-файл уже створено: https://www.figma.com/design/eeBocKmyLqYkLtZxCfR5fS (сторінки *Foundations* і *Components*). Залишилось тільки відкрити доступ: *Share → Anyone with the link can view*.
+* (Запасний варіант, якщо файл потрібно зробити заново) Figma: створити файл → імпортувати токени (плагін *Tokens Studio for Figma* → *Load from JSON*) → побудувати сторінки *Colors*, *Typography*, *Components* (CustomButton × 4 стилі × 3 стани, ProfileWidget compact/expanded, AnimatedCounter, ProductCard) → *Share → Anyone with the link can view*.
 
 **Evidence:** публічне посилання на Figma/Sketch.
 
