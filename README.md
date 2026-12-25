@@ -9,7 +9,7 @@
 | GitHub repository | https://github.com/gfinichuk-oss/mobile-widgets-app |
 | Live demo (Flutter Web) | https://gfinichuk-oss.github.io/mobile-widgets-app/ |
 | Відео-демонстрація | _вставити YouTube/Vimeo посилання_ |
-| Design system (Figma) | https://www.figma.com/design/eeBocKmyLqYkLtZxCfR5fS (перед подачею: Share → Anyone with the link can view) |
+| Design system (Figma) | https://www.figma.com/design/eeBocKmyLqYkLtZxCfR5fS |
 | Діаграми (draw.io / Miro) | [`docs/diagrams/architecture.drawio`](docs/diagrams/architecture.drawio) · [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) |
 | Android APK | _вставити посилання на Google Drive_ |
 
